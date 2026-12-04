@@ -4,9 +4,9 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Aparajita Kashyap | Biomedical Informatics &amp; Clinical AI Researcher</title>
-  <meta name="description" content="Aparajita Kashyap — PhD Candidate in Biomedical Informatics at Columbia University researching causal fairness, clinical risk prediction, and foundation models for electronic health records." />
+  <meta name="description" content="Aparajita Kashyap — PhD student in Biomedical Informatics at Columbia University researching causal inference, responsible and fair AI, structured EHR foundation models, and multimodal modeling for healthcare." />
   <meta property="og:title" content="Aparajita Kashyap | Biomedical Informatics &amp; Clinical AI Researcher" />
-  <meta property="og:description" content="PhD Candidate in Biomedical Informatics at Columbia University researching causal fairness, clinical risk prediction, and structured EHR foundation models." />
+  <meta property="og:description" content="PhD student in Biomedical Informatics at Columbia University researching causal inference, responsible and fair AI, structured EHR foundation models, and multimodal modeling for healthcare." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://aparakashyap.github.io/" />
   <link rel="canonical" href="https://aparakashyap.github.io/" />
@@ -20,12 +20,11 @@
 
   <header class="site-header">
     <div class="container header-inner">
-      <a href="#about" class="brand">Aparajita Kashyap</a>
+      <a href="index.html" class="brand">Aparajita Kashyap</a>
       <nav class="nav-links" id="navLinks" aria-label="Primary Navigation">
-        <a href="#about">About</a>
-        <a href="#publications">Publications</a>
-        <a href="#talks">Talks &amp; Posters</a>
-        <a href="#experience">Experience &amp; Service</a>
+        <a href="index.html" class="active" aria-current="page">About &amp; Publications</a>
+        <a href="talks.html">Talks &amp; Posters</a>
+        <a href="experience.html">Experience &amp; Service</a>
         <a href="assets/Kashyap_Aparajita_CV.pdf" target="_blank" rel="noopener noreferrer" class="nav-cv">CV ↗</a>
       </nav>
       <div class="header-actions">
@@ -43,23 +42,20 @@
     <section id="about" class="hero-section">
       <div class="container hero-grid">
         <div class="hero-bio">
-          <p class="eyebrow">PhD Candidate · Columbia University Department of Biomedical Informatics</p>
+          <p class="eyebrow">PhD Student · Columbia University Department of Biomedical Informatics</p>
           <h1>Aparajita Kashyap</h1>
-          <p class="lead">
-            I develop statistically rigorous, equitable machine learning and causal inference methods for observational clinical and genomic data.
-          </p>
           <p>
-            I am a PhD candidate in the <a href="https://www.dbmi.columbia.edu/" target="_blank" rel="noopener noreferrer">Department of Biomedical Informatics</a> at Columbia University (anticipated August 2027), co-advised by <a href="https://shalmalijoshi.github.io/" target="_blank" rel="noopener noreferrer">Dr. Shalmali Joshi</a> and <a href="https://www.dbmi.columbia.edu/profile/noemie-elhadad-phd/" target="_blank" rel="noopener noreferrer">Dr. Noémie Elhadad</a>. My dissertation bridges <strong>path-specific causal fairness</strong>, <strong>longitudinal clinical risk prediction</strong>, and <strong>structured EHR foundation model evaluation</strong> across real-world health systems and national biobanks.
+            I am a PhD student at Columbia University in the Department of Biomedical Informatics (anticipated graduation August 2027) coadvised by <a href="https://shalmalijoshi.github.io/" target="_blank" rel="noopener noreferrer">Shalmali Joshi</a> and <a href="https://www.dbmi.columbia.edu/profile/noemie-elhadad-phd/" target="_blank" rel="noopener noreferrer">Noémie Elhadad</a>. My research focuses on incorporating knowledge about societal and medical disparities into the model development and evaluation pipeline using approaches from causal inference. Currently, I am exploring how multimodal data (including whole-genome sequencing) can be integrated with structured EHR data to develop a multimodal foundation models. Recently, I had the opportunity to intern at Optum AI, where I built out a pipeline for heterogeneous effect estimation in longitudinal claims data.
           </p>
-          <p>
-            Previously, I earned my BA in Biophysics (with minors in Applied Mathematics &amp; Statistics and Space Science &amp; Technology) from Johns Hopkins University, where I researched cellular concentration sensing with Dr. Brian Camley, clinical machine learning at JHU Applied Physics Laboratory, computational biology at Memorial Sloan Kettering Cancer Center, and acute spaceflight physiology at JHU School of Medicine.
+          <p class="callout-text">
+            I am looking for work, and would be excited to talk to you about responsible AI use, public interest technology, and scaling data-driven methods in healthcare!
           </p>
 
           <div class="research-pillars" aria-label="Core research areas">
-            <span class="pill">Causal Fairness in Health AI</span>
-            <span class="pill">Longitudinal EHR Risk Modeling</span>
-            <span class="pill">Clinical Foundation Models</span>
-            <span class="pill">Health Equity &amp; Observational Data</span>
+            <span class="pill">Causal Inference</span>
+            <span class="pill">Responsible and Fair AI</span>
+            <span class="pill">Structured EHR foundation models</span>
+            <span class="pill">Multimodal modeling for healthcare</span>
           </div>
 
           <div class="contact-bar">
@@ -72,7 +68,10 @@
 
         <aside class="hero-card" aria-label="Quick profile facts">
           <div class="avatar-placeholder">
-            <img src="assets/profile.jpg" alt="Aparajita Kashyap" class="profile-photo" />          </div>
+            <img src="assets/profile.jpg" alt="Aparajita Kashyap" class="profile-photo">
+            <div class="avatar-monogram" aria-hidden="true">AK</div>
+            <p class="avatar-hint">Tip: Add <code>assets/profile.jpg</code> and uncomment the <code>&lt;img&gt;</code> tag in <code>index.html</code>.</p>
+          </div>
           <div class="quick-facts">
             <div class="fact-item">
               <span class="fact-label">Location</span>
@@ -80,7 +79,7 @@
             </div>
             <div class="fact-item">
               <span class="fact-label">Current Role</span>
-              <span class="fact-value">PhD Candidate, Columbia DBMI<br/>AI/ML Grad Research Intern, Optum AI Science</span>
+              <span class="fact-value">PhD Student, Columbia DBMI<br/>AI/ML Grad Research Intern, Optum AI Science</span>
             </div>
             <div class="fact-item">
               <span class="fact-label">Degrees</span>
@@ -91,8 +90,39 @@
       </div>
     </section>
 
+    <!-- News & Highlights Banner -->
+    <section id="news" class="section alt-bg">
+      <div class="container">
+        <div class="section-header">
+          <h2>Recent Highlights</h2>
+        </div>
+        <div class="news-grid">
+          <article class="news-card highlight-award">
+            <span class="news-date">2026 · Award</span>
+            <h3>ACM FAccT 2026 Best Paper Award (Top 3 of 325)</h3>
+            <p>Our paper <em>"A pipeline for enabling path-specific causal fairness in observational health data"</em> received a Best Paper Award at ACM FAccT 2026.</p>
+          </article>
+          <article class="news-card">
+            <span class="news-date">2026 · Publication</span>
+            <h3>NeurIPS 2026 &amp; Schizophrenia Acceptance</h3>
+            <p>Co-authored <em>"One Loss to Rule Them All: Marked Time-to-Event for Structured EHR Foundation Models"</em> (NeurIPS 2026) and first-authored <em>"Schizophrenia risk prediction following antecedent psychosis using machine learning"</em> (accepted in <em>Schizophrenia</em>).</p>
+          </article>
+          <article class="news-card">
+            <span class="news-date">June 2026 – Present</span>
+            <h3>AI/ML Graduate Research Intern at Optum AI Science</h3>
+            <p>Joined Optum AI Science as a Graduate Research Intern alongside completing my MPhil (May 2026) at Columbia University.</p>
+          </article>
+          <article class="news-card">
+            <span class="news-date">2026 · Community &amp; Service</span>
+            <h3>JAMIA 2026 &amp; Barnard Public Interest Technology</h3>
+            <p>Co-first-authored justice-oriented informatics proceedings in <em>JAMIA</em> and organized NYC Open Data Week (March 2026) &amp; NASA Space Apps Challenge (Oct 2025) at Barnard College.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
     <!-- Publications Section -->
-    <section id="publications" class="section alt-bg">
+    <section id="publications" class="section">
       <div class="container">
         <div class="section-header flex-between">
           <div>
@@ -336,182 +366,6 @@
               </div>
             </div>
           </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Presentations & Posters -->
-    <section id="talks" class="section">
-      <div class="container">
-        <div class="section-header">
-          <h2>Presentations, Invited Talks &amp; Posters</h2>
-        </div>
-
-        <div class="two-col-grid">
-          <div>
-            <h3 class="subsection-title">Presentations &amp; Invited Talks (8)</h3>
-            <ul class="timeline-list">
-              <li>
-                <span class="time-badge">11/2025</span>
-                <div>
-                  <strong>AMIA 2025 Annual Symposium</strong> · Atlanta, GA (Podium Abstract)<br/>
-                  <span>Leveraging data-driven analyses to improve subpopulation robustness of a schizophrenia prediction model.</span>
-                </div>
-              </li>
-              <li>
-                <span class="time-badge">10/2025</span>
-                <div>
-                  <strong>University of Washington Biomedical Informatics Research Colloquium</strong> · Seattle, WA (Invited Talk)<br/>
-                  <span>Leveraging data-driven analyses to characterize subpopulation robustness.</span>
-                </div>
-              </li>
-              <li>
-                <span class="time-badge">03/2025</span>
-                <div>
-                  <strong>SNF Center for Precision Psychiatry and Mental Health</strong> · New York, NY (Invited Talk)<br/>
-                  <span>Machine learning predicts diagnostic transition to schizophrenia using administrative claims data.</span>
-                </div>
-              </li>
-              <li>
-                <span class="time-badge">11/2024</span>
-                <div>
-                  <strong>AMIA 2024 Annual Symposium</strong> · San Francisco, CA (Panel Speaker)<br/>
-                  <span>Making justice and equity tangible in informatics.</span>
-                </div>
-              </li>
-              <li>
-                <span class="time-badge">04/2024</span>
-                <div>
-                  <strong>Machine Learning for Healthcare, Columbia University</strong> · New York, NY (Invited Lecture)<br/>
-                  <span>Machine learning for time series data.</span>
-                </div>
-              </li>
-              <li>
-                <span class="time-badge">11/2023</span>
-                <div>
-                  <strong>AMIA 2023 Annual Symposium</strong> · New Orleans, LA (Oral Presentation)<br/>
-                  <span>Synthesizing gaps and priorities for a justice informatics research agenda.</span>
-                </div>
-              </li>
-              <li>
-                <span class="time-badge">05/2023</span>
-                <div>
-                  <strong>World Congress on Endometriosis</strong> · Edinburgh, UK (Oral Presentation)<br/>
-                  <span>Investigating racial inequality in drug prescriptions for patients with endometriosis.</span>
-                </div>
-              </li>
-              <li>
-                <span class="time-badge">05/2022</span>
-                <div>
-                  <strong>JHU Biophysics Undergraduate Research Festival</strong> · Baltimore, MD (Oral Presentation)<br/>
-                  <span>Tradeoffs in concentration sensing in dynamic environments.</span>
-                </div>
-              </li>
-            </ul>
-          </div>
-
-          <div>
-            <h3 class="subsection-title">Conference Posters (12)</h3>
-            <ul class="compact-list">
-              <li><strong>CHIL 2025 (Berkeley, CA · 06/2025):</strong> Evaluating intersectional causal fairness for schizophrenia risk prediction.</li>
-              <li><strong>NY Academy of Sciences (New York, NY · 06/2025):</strong> Expanding Endometriosis Diagnostic Guidelines Captures More Women with Non-Classical Symptoms, Different Care-Seeking Patterns, and Lack of Access to Surgical Care.</li>
-              <li><strong>Columbia University Data Science Day (New York, NY · 04/2025):</strong> Leveraging data-driven analyses to improve subpopulation robustness of a schizophrenia prediction model.</li>
-              <li><strong>ACM SIGCHI 2025 Extended Abstracts (Tokyo, Japan · 04/2025):</strong> Something Similar: Exploring the Usefulness of an On-the-Spot Meal Recommendation System for Health Goal Attainment.</li>
-              <li><strong>ML4H 2024 Demo Track (Vancouver, Canada · 12/2024):</strong> MEDS Decentralized, Extensible Validation (MEDS-DEV) Benchmark: Establishing Reproducibility and Comparability in ML for Health.</li>
-              <li><strong>AMIA 2024 Annual Symposium (San Francisco, CA · 11/2024):</strong> Leveraging machine learning explanations to assess the appropriateness of using demographic information during schizophrenia onset prediction.</li>
-              <li><strong>OHDSI 2024 Global Symposium (New Brunswick, NJ · 10/2024):</strong> The Impact of Evolving Diagnostic Guidelines on Clinical Characterization of Endometriosis.</li>
-              <li><strong>NLM T15 Training Conference (Stanford, CA · 06/2023):</strong> Investigating racial inequality in drug prescriptions for patients with endometriosis.</li>
-              <li><strong>World Congress on Endometriosis (Edinburgh, UK · 05/2023):</strong> Data-driven identification of symptoms of interest in the early detection of endometriosis.</li>
-              <li><strong>JHU DREAMS Symposium (Baltimore, MD · 04/2021):</strong> Generalizable precision medicine tools for patient cohort discovery and visualization.</li>
-              <li><strong>NASA Human Research Program Investigator's Workshop (Galveston, TX · 01/2020):</strong> Multivariate analysis of human health and performance in an acute spaceflight simulation.</li>
-              <li><strong>NASA Human Research Program Investigator's Workshop (Galveston, TX · 01/2020):</strong> Vestibular and postural assessment device and methods.</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Experience, Teaching & Leadership -->
-    <section id="experience" class="section alt-bg">
-      <div class="container">
-        <div class="section-header">
-          <h2>Experience, Teaching &amp; Leadership</h2>
-        </div>
-
-        <div class="three-col-grid">
-          <div class="info-block">
-            <h3>Research &amp; Industry Experience</h3>
-            <ul class="detail-list">
-              <li>
-                <strong>Optum AI Science</strong> · <em>Jun 2026 – Present</em><br/>
-                AI/ML Graduate Research Intern
-              </li>
-              <li>
-                <strong>Columbia University DBMI</strong> · <em>Sep 2022 – Present</em><br/>
-                Graduate Researcher (Advisors: Drs. Shalmali Joshi &amp; Noémie Elhadad)
-              </li>
-              <li>
-                <strong>Johns Hopkins University</strong> · <em>Nov 2019 – Aug 2022</em><br/>
-                Undergraduate Researcher, Dept. of Physics &amp; Astronomy &amp; Dept. of Biophysics (Advisor: Dr. Brian Camley; Departmental Honors Thesis)
-              </li>
-              <li>
-                <strong>Memorial Sloan Kettering Cancer Center</strong> · <em>Jun 2021 – Aug 2021</em><br/>
-                Computational Biology Summer Intern (Advisor: Dr. Christina Leslie)
-              </li>
-              <li>
-                <strong>JHU Applied Physics Laboratory</strong> · <em>Apr 2020 – Jun 2021</em><br/>
-                CIRCUIT Intern (Supervisors: Hannah P. Cowley, Dr. William Gray-Roncal)
-              </li>
-              <li>
-                <strong>JHU School of Medicine</strong> · <em>Feb 2019 – May 2020</em><br/>
-                Undergraduate Researcher, Dept. of Otolaryngology (Advisor: Dr. Mark Shelhamer)
-              </li>
-            </ul>
-          </div>
-
-          <div class="info-block">
-            <h3>Leadership &amp; Service</h3>
-            <ul class="detail-list">
-              <li>
-                <strong>Public Interest Technology, Barnard College</strong> · <em>Jan 2025 – Present</em><br/>
-                Graduate Assistant developing undergraduate extracurricular programming, including <em>New York City Open Data Week</em> (Mar 2026) and <em>NASA Space Apps Challenge</em> (Oct 2025).
-              </li>
-              <li>
-                <strong>Justice Informatics Group</strong> · <em>Sep 2022 – Present</em><br/>
-                Member identifying methods and research gaps for justice-oriented biomedical informatics.
-              </li>
-              <li>
-                <strong>Disability Ethics, Intersectionality &amp; AI/ML Bias Speaker Series</strong> · <em>Jan 2023 – May 2024</em><br/>
-                Series Coordinator organizing talks and discussion groups on disability ethics in AI/ML.
-              </li>
-              <li>
-                <strong>Columbia Precision Medicine &amp; Society</strong> · <em>Nov 2023 – May 2024</em><br/>
-                Graduate Fellow organizing workshops on precision medicine, ethics, privacy, and fairness.
-              </li>
-            </ul>
-          </div>
-
-          <div class="info-block">
-            <h3>Education &amp; Teaching</h3>
-            <ul class="detail-list">
-              <li>
-                <strong>Columbia University</strong><br/>
-                PhD in Biomedical Informatics (Anticipated August 2027)<br/>
-                MPhil in Biomedical Informatics (May 2026)<br/>
-                MA in Biomedical Informatics (January 2024)
-              </li>
-              <li>
-                <strong>Johns Hopkins University</strong><br/>
-                BA in Biophysics (May 2022)<br/>
-                Minors: Applied Mathematics &amp; Statistics; Space Science &amp; Technology
-              </li>
-              <li>
-                <strong>Teaching Assistantships (Columbia)</strong><br/>
-                Machine Learning in Healthcare (Spring 2024)<br/>
-                Acculturation to Programming and Statistics (Fall 2023)
-              </li>
-            </ul>
-          </div>
         </div>
       </div>
     </section>
